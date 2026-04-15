@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect - Feed</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+</head>
+<body>
+    <nav class="glass">
+        <div class="logo" onclick="window.location.href='index.html'">Connect</div>
+        <div class="nav-links">
+            <a href="index.html">Feed</a>
+            <a href="#" id="my-profile-link">Profile</a>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container" id="feed-container">
+        <!-- Create Post Section -->
+        <div class="create-post-card glass">
+            <textarea id="post-input" placeholder="What's on your mind?" rows="3"></textarea>
+            <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
+                <button class="primary-btn" style="width: auto; padding: 0.6rem 2rem;" id="submit-post">Post</button>
+            </div>
+        </div>
+
+        <!-- Posts Feed -->
+        <div id="posts-list">
+            <!-- Posts will be injected here -->
+            <div style="text-align: center; margin-top: 2rem;">Loading feed...</div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/feed.js"></script>
+</body>
+</html>
